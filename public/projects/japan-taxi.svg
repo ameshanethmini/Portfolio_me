@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0f172a"/>
+  <rect x="40" y="40" width="720" height="420" rx="12" fill="#1e293b" stroke="#334155"/>
+  <rect x="40" y="40" width="720" height="48" rx="12" fill="#0ea5e9"/>
+  <text x="400" y="72" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="16" font-weight="700">Hayaku Japan Taxi</text>
+  <text x="90" y="140" fill="#fff" font-family="Arial,sans-serif" font-size="26" font-weight="800">Luxury airport &amp; city transfers</text>
+  <text x="90" y="175" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="14">Japan booking platform · Admin dashboard</text>
+  <rect x="90" y="210" width="280" height="50" rx="8" fill="#334155"/>
+  <rect x="90" y="280" width="280" height="50" rx="8" fill="#334155"/>
+  <rect x="400" y="210" width="310" height="200" rx="10" fill="#0369a1" opacity="0.35"/>
+  <text x="555" y="320" text-anchor="middle" fill="#bae6fd" font-size="48">=•</text>
+  <rect x="90" y="360" width="160" height="40" rx="6" fill="#0ea5e9"/>
+  <text x="170" y="386" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Book now</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#ecfdf5"/>
+  <rect x="40" y="40" width="720" height="420" rx="12" fill="#fff" stroke="#a7f3d0"/>
+  <rect x="40" y="40" width="720" height="48" rx="12" fill="#059669"/>
+  <text x="400" y="72" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="16" font-weight="700">PetHeed Animal Clinic</text>
+  <text x="90" y="130" fill="#064e3b" font-family="Arial,sans-serif" font-size="24" font-weight="800">Veterinary clinic management</text>
+  <rect x="90" y="170" width="200" height="220" rx="8" fill="#d1fae5"/>
+  <rect x="310" y="170" width="420" height="100" rx="8" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <rect x="310" y="290" width="200" height="100" rx="8" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <rect x="530" y="290" width="200" height="100" rx="8" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <text x="190" y="280" text-anchor="middle" fill="#047857" font-size="40">=></text>
+  <text x="520" y="400" text-anchor="middle" fill="#059669" font-size="14" font-weight="700">Patients · POS · Scheduling · Reports</text>
+</svg>

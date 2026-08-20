@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import AnimatedAvatar from "@/components/AnimatedAvatar";
 import ContactForm from "@/components/ContactForm";
+import ProjectPreview from "@/components/ProjectPreview";
 import SiteHeader from "@/components/SiteHeader";
 
 const skillGroups = [
@@ -85,6 +86,9 @@ type Project = {
   accent: string;
   url: string;
   liveUrl?: string;
+  preview?: string;
+  previewVideo?: string;
+  previewSlides?: string[];
 };
 
 const projects: Project[] = [
@@ -97,6 +101,8 @@ const projects: Project[] = [
     tags: ["Laravel", "PHP", "Blade", "JavaScript"],
     accent: "violet",
     url: "https://github.com/ameshanethmini/AVONDORA-Travels-website-",
+    liveUrl: "https://www.avondora.com/",
+    preview: "/projects/avondora.svg",
   },
   {
     number: "02",
@@ -107,16 +113,18 @@ const projects: Project[] = [
     tags: ["Next.js", "TypeScript", "React", "Tailwind CSS"],
     accent: "blue",
     url: "https://github.com/ameshanethmini/Dermas_WebSite",
+    preview: "/projects/dermas-website.svg",
   },
   {
     number: "03",
     title: "Manufacturing Management App",
-    type: "Full stack · MERN",
+    type: "Mobile app · Node.js API",
     description:
-      "A MERN-stack manufacturing application with a Node.js and Express backend, MongoDB data layer, and a React Native mobile module for connected operational workflows.",
-    tags: ["MongoDB", "Express.js", "React Native", "Node.js"],
+      "A production workflow app with a React Native (Expo) mobile UI and a Node.js / Express API backend for job tracking across cutting, washing, QC, packing, and warehouse stages.",
+    tags: ["React Native", "Expo", "Node.js", "Express.js"],
     accent: "cyan",
     url: "https://github.com/ameshanethmini/amesha_manufacturing_app",
+    preview: "/projects/manufacturing-dashboard.png",
   },
   {
     number: "04",
@@ -127,6 +135,12 @@ const projects: Project[] = [
     tags: ["Java", "HTML & CSS", "JavaScript"],
     accent: "violet",
     url: "https://github.com/ameshanethmini/driving_management_system",
+    preview: "/projects/driving.svg",
+    previewSlides: [
+      "/projects/driving-home.png",
+      "/projects/driving-appointment.png",
+      "/projects/driving-contact.png",
+    ],
   },
   {
     number: "05",
@@ -137,6 +151,7 @@ const projects: Project[] = [
     tags: ["Laravel", "PHP", "Blade"],
     accent: "blue",
     url: "https://github.com/ameshanethmini/Dermas_System",
+    preview: "/projects/dermas-system.svg",
   },
   {
     number: "06",
@@ -147,6 +162,8 @@ const projects: Project[] = [
     tags: ["Laravel", "Blade", "MySQL"],
     accent: "cyan",
     url: "https://github.com/ameshanethmini/Cosmetics-shop",
+    liveUrl: "https://cosmeticshop.lk/",
+    preview: "/projects/cosmetics.svg",
   },
   {
     number: "07",
@@ -157,6 +174,12 @@ const projects: Project[] = [
     tags: ["Python", "Jupyter", "Machine Learning"],
     accent: "violet",
     url: "https://github.com/ameshanethmini/AIML-Y2S1-Online-payment-fraud-detection",
+    preview: "/projects/fraud-detection.svg",
+    previewSlides: [
+      "/projects/fraud-roc.png",
+      "/projects/fraud-report.png",
+      "/projects/fraud-metrics.png",
+    ],
   },
   {
     number: "08",
@@ -167,6 +190,8 @@ const projects: Project[] = [
     tags: ["Laravel", "PHP", "Blade", "JavaScript"],
     accent: "blue",
     url: "https://github.com/ameshanethmini/Japan-Taxi",
+    liveUrl: "https://ginzataxi.com",
+    preview: "/projects/japan-taxi.svg",
   },
   {
     number: "09",
@@ -177,6 +202,7 @@ const projects: Project[] = [
     tags: ["Laravel", "PHP", "Blade"],
     accent: "cyan",
     url: "https://github.com/ameshanethmini/PetHeed-Animal-Clinic---Management-System",
+    preview: "/projects/petheed.svg",
   },
 ];
 
@@ -231,8 +257,8 @@ export default function Home() {
               </a>
               <a
                 className="button button-secondary"
-                href="/Amesha-Rajapaksha-CV.docx"
-                download
+                href="/Amesha-Rajapaksha-CV.pdf"
+                download="Amesha-Rajapaksha-CV.pdf"
               >
                 <Download size={18} /> Download CV
               </a>
@@ -525,6 +551,13 @@ export default function Home() {
                 key={project.title}
               >
                 <div className="project-art">
+                  <ProjectPreview
+                    title={project.title}
+                    preview={project.preview}
+                    previewVideo={project.previewVideo}
+                    previewSlides={project.previewSlides}
+                  />
+                  <div className="project-art-overlay" aria-hidden="true" />
                   <span>{project.number}</span>
                   <strong>{project.title}</strong>
                   <em>{project.tags[0]}</em>
@@ -706,8 +739,8 @@ export default function Home() {
               </a>
               <a
                 className="button button-ghost"
-                href="/Amesha-Rajapaksha-CV.docx"
-                download
+                href="/Amesha-Rajapaksha-CV.pdf"
+                download="Amesha-Rajapaksha-CV.pdf"
               >
                 <Download size={18} /> Download CV
               </a>
